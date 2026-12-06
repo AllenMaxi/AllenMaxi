@@ -28,8 +28,8 @@
   <g transform="translate(20, 20)">
     <rect width="184" height="78" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
     <text x="14" y="22" class="step">01 · FULL-STACK UX</text>
-    <text x="14" y="44" class="head">TypeScript &amp; Next.js</text>
-    <text x="14" y="62" class="desc">SSR, Core Web Vitals, a11y</text>
+    <text x="14" y="44" class="head">React &amp; TypeScript</text>
+    <text x="14" y="62" class="desc">Product features, SDK, a11y</text>
   </g>
 
   <!-- Card 2 -->

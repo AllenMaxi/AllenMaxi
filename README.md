@@ -23,8 +23,8 @@
 ### Experience & Current Role
 
 - **Full Stack & AI Engineer @ [Brickken](https://www.brickken.com)** *(Mar 2025 - Present · Barcelona)*
-  - Leading Next.js and TypeScript frontend architecture for a Web3 tokenization platform, optimizing SSR, SEO, and Core Web Vitals.
-  - Designing and shipping production **AI support agents** using **Python**, **LangGraph**, **LangChain**, **MCP**, curated **SKILL.md** knowledge modules, and **RAG**, reducing repetitive support ticket volume by **30%**.
+  - Building core product features in **React** and **TypeScript** for a Web3 tokenization platform, focusing on performance, maintainability, and user experience.
+  - Implementing production AI systems, agent orchestration, **SDK / CLI tooling**, **MCP** integrations, curated **SKILL.md** knowledge modules, and **RAG** workflows using **Python**, **LangGraph**, and **LangChain**, reducing repetitive support ticket volume by **30%**.
   - Co-presenting Brickken technical Office Hours on **Agentic APIs** (`prepare / sign / send / poll`) and **x402** agent payment workflows, and publishing engineering research on local open-weight models, GDPR/DORA AI privacy, and deterministic testing.
 - **Full Stack Developer @ Allin Platform** *(Apr 2022 - Oct 2023 · Remote, Australia)* · React, TypeScript, data-driven dashboards, a11y redesign, and Jest/Playwright test suites (**-25% regression bugs**).
 - **Frontend & Full Stack Developer @ TIARG & Alkemy** *(May 2020 - Mar 2022 · Argentina)* · React, Redux, Node.js backend services, and GitHub Actions CI/CD.
