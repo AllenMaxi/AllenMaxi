@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+production+AI+agents%2C+MCP+tooling+%26+Agentic+APIs;6+years+shipping+TypeScript%2C+React%2C+Next.js%2C+Node.js+%26+PostgreSQL;Local+open-weight+model+evaluation%2C+privacy+%26+deterministic+testing" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+production+AI+agents+with+Python%2C+LangGraph%2C+LangChain+%26+MCP;6+years+shipping+TypeScript%2C+React%2C+Next.js%2C+Node.js+%26+PostgreSQL;Local+open-weight+model+evaluation%2C+privacy+%26+deterministic+testing" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 - **Full Stack & AI Engineer @ [Brickken](https://www.brickken.com)** *(Mar 2025 - Present · Barcelona)*
   - Leading Next.js and TypeScript frontend architecture for a Web3 tokenization platform, optimizing SSR, SEO, and Core Web Vitals.
-  - Designing and shipping production **AI support agents** using **MCP**, curated **SKILL.md** knowledge modules, and **RAG**, reducing repetitive support ticket volume by **30%**.
+  - Designing and shipping production **AI support agents** using **Python**, **LangGraph**, **LangChain**, **MCP**, curated **SKILL.md** knowledge modules, and **RAG**, reducing repetitive support ticket volume by **30%**.
   - Co-presenting Brickken technical Office Hours on **Agentic APIs** (`prepare / sign / send / poll`) and **x402** agent payment workflows, and publishing engineering research on local open-weight models, GDPR/DORA AI privacy, and deterministic testing.
 - **Full Stack Developer @ Allin Platform** *(Apr 2022 - Oct 2023 · Remote, Australia)* · React, TypeScript, data-driven dashboards, a11y redesign, and Jest/Playwright test suites (**-25% regression bugs**).
 - **Frontend & Full Stack Developer @ TIARG & Alkemy** *(May 2020 - Mar 2022 · Argentina)* · React, Redux, Node.js backend services, and GitHub Actions CI/CD.
@@ -61,7 +61,7 @@
 
 | Area | Technologies |
 | :--- | :--- |
-| **AI & Agents** | ![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square&logoColor=38BDF8) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG_%26_SKILL.md-1E293B?style=flat-square) ![Local LLMs](https://img.shields.io/badge/Local_Open--Weight_Models-1E293B?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
+| **AI & Agents** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=38BDF8) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square&logoColor=38BDF8) ![RAG](https://img.shields.io/badge/RAG_%26_SKILL.md-1E293B?style=flat-square) ![Local LLMs](https://img.shields.io/badge/Local_Open--Weight_Models-1E293B?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
 | **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) |
 | **Backend & Web3** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![ethers.js](https://img.shields.io/badge/ethers.js_%26_x402-2535A0?style=flat-square) |
 | **Testing & Infra** | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
