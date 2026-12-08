@@ -40,6 +40,7 @@
 
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
+| **[Patchbay](https://github.com/AllenMaxi/patchbay)** *(★ 1 · CI ✓)* | `TypeScript` `Electron` `Rust Tauri v2` `MCP` | Open-source Desktop Control Room for Hermes, Claude Code, Cursor, OpenCode, Codex & Gemini CLI with human-in-the-loop guardrails, 14 MCP modules, and cron kill-switches. |
 | **[ContextGraph](https://github.com/AllenMaxi/ContextGraph)** *(★ 23)* | `Python` `MCP` | Shared memory bus for MCP-compatible agents with permissions, subscriptions, and optional payments. |
 | **[ContextClaw](https://github.com/AllenMaxi/ContextClaw)** *(★ 3)* | `Python` `Agents` | Unified multi-agent orchestrator bringing together core capabilities from the Claw agent family. |
 | **[ContextLens](https://github.com/AllenMaxi/ContextLens)** | `TypeScript` | Real-time context window budget tracker with actionable tips to cut token waste. |
